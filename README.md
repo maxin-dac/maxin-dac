@@ -43,6 +43,16 @@ After starting my career in public law, I retrained in IT and then moved into da
 
 ---
 
+### 🌍 [CO2 Atlas](https://github.com/maxin-dac/co2-atlas)
+
+> Bilingual analytical dashboard tracking global fossil CO2 emissions (1750–2025) and climate warming (1850–2025), built on Our World in Data / Global Carbon Budget series and leading climate observatories.
+
+<p align="left">
+<a href="https://carbonatlas.streamlit.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
+<a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+---
+
 ## Tech Stack
 
 <!-- STACK:START -->
