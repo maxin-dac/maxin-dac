@@ -14,9 +14,6 @@
       <stop offset="0.92" stop-color="#D96852"/>
       <stop offset="1" stop-color="#D96852" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="1.5" cy="1.5" r="1" fill="#A5DAD3" opacity="0.5"/>
-    </pattern>
     <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -35,9 +32,8 @@
     </linearGradient>
   </defs>
 
-  <!-- voile chaud central et trame de points -->
+  <!-- voile chaud central -->
   <rect width="1200" height="120" fill="url(#veil)"/>
-  <rect width="1200" height="120" fill="url(#dots)"/>
 
   <!-- flux de données ondulé -->
   <g fill="none" stroke-linecap="round">

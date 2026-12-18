@@ -26,6 +26,8 @@ jobs:
         run: pip install requests
 
       - name: Generate stack badges
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate_stack.py
 
       - name: Clean obsolete assets
