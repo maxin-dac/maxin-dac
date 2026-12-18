@@ -33,7 +33,7 @@ After starting my career in public law, I retrained in IT and then moved into da
 
 ---
 
-### 🛰 [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk)
+### 🌐 [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk)
 
 > Macro-financial country risk analysis tool, based exclusively on official data and documented rules. Scenario analysis for risk/opportunity assessment. Bilingual interface 🇫🇷/🇬🇧 · 217 economies · 17 indicators · sovereign ratings from S&P, Moody's, and Fitch · official sources.
 
@@ -50,6 +50,15 @@ After starting my career in public law, I retrained in IT and then moved into da
 <p align="left">
 <a href="https://carbonatlas.streamlit.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
 <a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+
+### 📊 Demografia
+
+> Demografia tracks the natural balance - births minus deaths - of 236 countries and territories, from 1950 estimates to 2100 projections.
+Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN sources.
+
+<p align="left">
+<a href="https://demografia.streamlit.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-ECC846?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
+<a href="https://github.com/maxin-dac/demografia" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 ---
 
