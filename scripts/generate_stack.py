@@ -65,13 +65,20 @@ BADGE_MAP = {
     "nodejs":        ("Node.js",        "339933", "node.js"),
 }
 
-DISPLAY_ORDER = [
-    "python", "sql", "pandas", "numpy", "plotly", "streamlit",
-    "powerbi", "excel", "azure", "jupyter", "docker", "fastapi",
-    "flask", "django", "postgresql", "mysql", "mongodb",
-    "scikit-learn", "pytorch", "tensorflow", "javascript",
-    "react", "typescript", "nodejs", "git", "github", "vscode",
-    "copilot"
+STACK_GROUPS = [
+    ("Languages & Data", [
+        "python", "sql", "pandas", "numpy",
+        "scikit-learn", "pytorch", "tensorflow", "jupyter",
+    ]),
+    ("Analytics & BI", [
+        "plotly", "streamlit", "powerbi", "excel",
+    ]),
+    ("Web, Cloud & Tools", [
+        "javascript", "typescript", "react", "nodejs",
+        "fastapi", "flask", "django",
+        "azure", "docker", "postgresql", "mysql", "mongodb",
+        "git", "github", "vscode", "copilot",
+    ]),
 ]
 
 TECH_KEYWORDS = {
@@ -242,10 +249,14 @@ def make_badge(label, color, logo):
 
 
 def generate_stack_markdown(all_techs):
-    badges = [make_badge(*BADGE_MAP[t]) for t in DISPLAY_ORDER if t in all_techs]
-    if not badges:
+    sections = []
+    for label, techs in STACK_GROUPS:
+        badges = [make_badge(*BADGE_MAP[t]) for t in techs if t in all_techs]
+        if badges:
+            sections.append(f"**{label}**<br>\n" + " ".join(badges))
+    if not sections:
         return "_Stack auto-détecté : aucun repo public pour l'instant._"
-    return " ".join(badges)
+    return "\n\n".join(sections)
 
 # ─── INJECTION README ─────────────────────────────────────────────────────────
 

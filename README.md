@@ -1,15 +1,17 @@
-<img src="assets/banner-header.svg" alt="" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-header-dark.svg">
+  <img src="assets/banner-header.svg" alt="" width="100%" />
+</picture>
 
 <div align="center">
 
 # 👋 Hi, I'm Max!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F5B800&center=true&vCenter=true&background=0D1117&width=650&height=50&lines=Data+Analyst+%C2%B7+Business+Intelligence;Always+learning+%E2%80%94+AI%2C+Cloud%2C+Automation" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=247F82&center=true&vCenter=true&width=650&height=50&lines=Data+Analyst+%C2%B7+Business+Intelligence;Always+learning+%E2%80%94+AI%2C+Cloud%2C+Automation" alt="Typing SVG" />
 
 <br>
 
-<a href="https://www.linkedin.com/in/maximendacleu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-[![Portfolio](https://img.shields.io/badge/Portfolio-F5B800?style=for-the-badge)](https://maxin-dac.github.io)
+<a href="https://www.linkedin.com/in/maximendacleu" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a> <a href="https://maxin-dac.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-F5B800?style=for-the-badge" alt="Portfolio" /></a>
 
 </div>
 
@@ -27,38 +29,25 @@ After starting my career in public law, I retrained in IT and then moved into da
 
 > An integrated bilingual platform (EN/FR) analyzing global economies using a PESTEL approach. 217 countries · 2000-2024 · 58 structured World Bank indicators.
 
-<p align="left">
-<a href="https://world-economic-dashboard.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0B2C8A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/maxin-dac/world-economic-dashboard" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
----
+<a href="https://world-economic-dashboard.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0B2C8A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/world-economic-dashboard" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 ### 🌐 [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk)
 
 > Macro-financial country risk analysis tool, based exclusively on official data and documented rules. Scenario analysis for risk/opportunity assessment. Bilingual interface 🇫🇷/🇬🇧 · 217 economies · 17 indicators · sovereign ratings from S&P, Moody's, and Fitch · official sources.
 
-<p align="left">
-<a href="https://country-risk-desk.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0A2C3A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/maxin-dac/country-risk-desk" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
----
+<a href="https://country-risk-desk.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0A2C3A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/country-risk-desk" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 ### 🌍 [CO2 Atlas](https://github.com/maxin-dac/co2-atlas)
 
 > Bilingual analytical dashboard tracking global fossil CO2 emissions (1750–2025) and climate warming (1850–2025), built on Our World in Data / Global Carbon Budget series and leading climate observatories.
 
-<p align="left">
-<a href="https://carbonatlas.streamlit.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<a href="https://carbonatlas.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
-### 📊 Demografia
+### 📊 [Demografia](https://github.com/maxin-dac/demografia)
 
-> Demografia tracks the natural balance - births minus deaths - of 236 countries and territories, from 1950 estimates to 2100 projections.
-Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN sources.
+> Demografia tracks the natural balance - births minus deaths - of 236 countries and territories, from 1950 estimates to 2100 projections. Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN sources.
 
-<p align="left">
-<a href="https://demografia.streamlit.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-ECC846?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
-<a href="https://github.com/maxin-dac/demografia" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<a href="https://demografia.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-9A6700?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/demografia" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
 
 ---
 
@@ -66,7 +55,14 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 
 <!-- STACK:START -->
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**Languages & Data**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+**Analytics & BI**<br>
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+
+**Web, Cloud & Tools**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 <!-- STACK:END -->
 
@@ -78,16 +74,17 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 
 **Microsoft Certified**
 
-<img src="https://img.shields.io/badge/DP--900%20Azure%20Data-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="DP-900 Data" /> <img src="https://img.shields.io/badge/AI--901%20Azure%20AI-0050D9?style=flat-square&logo=microsoftazure&logoColor=white" alt="AI-901 AI" />   <img src="https://img.shields.io/badge/PL--900%20Power%20Platform-742774?style=flat-square&logo=microsoft&logoColor=white" alt="PL-900 Power Platform" /> <img src="https://img.shields.io/badge/AZ--900%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900 Azure" /> <img src="https://img.shields.io/badge/SC--900%20Security%20Compliance%20&%20Identity-00A4EF?style=flat-square&logo=microsoft&logoColor=white" alt="SC--900%20Security%20Compliance%20&%20Identity" />
+<img src="https://img.shields.io/badge/DP--900%20Azure%20Data-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="DP-900 Data" /> <img src="https://img.shields.io/badge/AI--901%20Azure%20AI-0050D9?style=flat-square&logo=microsoftazure&logoColor=white" alt="AI-901 AI" /> <img src="https://img.shields.io/badge/PL--900%20Power%20Platform-742774?style=flat-square&logo=microsoft&logoColor=white" alt="PL-900 Power Platform" /><br>
+<img src="https://img.shields.io/badge/AZ--900%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="AZ-900 Azure" /> <img src="https://img.shields.io/badge/SC--900%20Security%20Compliance%20&%20Identity-00A4EF?style=flat-square&logo=microsoft&logoColor=white" alt="SC-900 Security Compliance & Identity" />
 
 **Other**
 
-<img src="https://img.shields.io/badge/Certiport%20IT%20Support-E8452C?style=flat-square" alt="Certiport IT Support" /> <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square" alt="Google Analytics" />
+<img src="https://img.shields.io/badge/Certiport%20IT%20Support-E8452C?style=flat-square&logo=pearson&logoColor=white" alt="Certiport IT Support" /> <img src="https://img.shields.io/badge/Google%20Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white" alt="Google Analytics" />
 
 **Microsoft Applied Skills**
 
 | Skill | Earned |
-|-------|--------|
+|-------|-------:|
 | Build an agent in Microsoft Copilot Studio | Sep 2026 |
 | Develop an agent with integrated tools | Sep 2026 |
 | Get started developing agents in Microsoft Foundry | Jul 2026 |
@@ -101,7 +98,7 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 <br>
 
 | Skill | Earned |
-|-------|--------|
+|-------|-------:|
 | Protect information in Microsoft 365 Copilot by using Microsoft Purview | Sep 2026 |
 | Manage GitHub secret scanning by using GitHub Copilot | Jul 2026 |
 | Resolve GitHub issues by using GitHub Copilot | Jul 2026 |
@@ -121,9 +118,10 @@ Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Offici
 ---
 
 <div align="center">
-
-<sub><b>Open to Data Analyst / BI Analyst / Market Research opportunities. Also available for IT Support roles.</b></sub>
-
+  <sub><b>Open to Data Analyst / BI Analyst / Market Research opportunities. Also available for IT Support roles.</b></sub>
+  <br>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-footer-dark.svg">
+    <img src="assets/banner-footer.svg" alt="" width="100%" />
+  </picture>
 </div>
-
-<img src="assets/banner-footer.svg" alt="" width="100%" />
