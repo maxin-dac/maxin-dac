@@ -25,29 +25,50 @@ After starting my career in public law, I retrained in IT and then moved into da
 
 ## Featured Projects
 
-### 🌍 [Global Economic Intelligence Dashboard](https://github.com/maxin-dac/world-economic-dashboard)
-
-> An integrated bilingual platform (EN/FR) analyzing global economies using a PESTEL approach. 217 countries · 2000-2024 · 58 structured World Bank indicators.
-
-<a href="https://world-economic-dashboard.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0B2C8A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/world-economic-dashboard" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-### 🌐 [Country Risk Desk](https://github.com/maxin-dac/country-risk-desk)
-
-> Macro-financial country risk analysis tool, based exclusively on official data and documented rules. Scenario analysis for risk/opportunity assessment. Bilingual interface 🇫🇷/🇬🇧 · 217 economies · 17 indicators · sovereign ratings from S&P, Moody's, and Fitch · official sources.
-
-<a href="https://country-risk-desk.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0A2C3A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/country-risk-desk" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-### 🌍 [CO2 Atlas](https://github.com/maxin-dac/co2-atlas)
-
-> Bilingual analytical dashboard tracking global fossil CO2 emissions (1750–2025) and climate warming (1850–2025), built on Our World in Data / Global Carbon Budget series and leading climate observatories.
-
-<a href="https://carbonatlas.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
-
-### 📊 [Demografia](https://github.com/maxin-dac/demografia)
-
-> Demografia tracks the natural balance - births minus deaths - of 236 countries and territories, from 1950 estimates to 2100 projections. Bilingual interface 🇫🇷/🇬🇧 · 236 countries and territories · Official UN sources.
-
-<a href="https://demografia.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-9A6700?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a> <a href="https://github.com/maxin-dac/demografia" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌍 <a href="https://github.com/maxin-dac/world-economic-dashboard">Global Economic Intelligence Dashboard</a></h3>
+      <p>Macroeconomic platform analyzing global economies using a PESTEL framework.</p>
+      <p><sub>🇫🇷/🇬🇧 Bilingual · 217 countries · 2000–2024 · 58 World Bank indicators</sub></p>
+      <a href="https://world-economic-dashboard.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0B2C8A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/maxin-dac/world-economic-dashboard" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌐 <a href="https://github.com/maxin-dac/country-risk-desk">Country Risk Desk</a></h3>
+      <p>Macro-financial country risk analysis tool with rule-based scoring and scenario assessment.</p>
+      <p><sub>🇫🇷/🇬🇧 Bilingual · 217 economies · 17 indicators · S&amp;P, Moody's &amp; Fitch ratings</sub></p>
+      <a href="https://country-risk-desk.onrender.com/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-0A2C3A?style=for-the-badge&logo=render&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/maxin-dac/country-risk-desk" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌡️ <a href="https://github.com/maxin-dac/co2-atlas">CO2 Atlas</a></h3>
+      <p>Analytical dashboard tracking global fossil CO2 emissions and climate warming.</p>
+      <p><sub>🇫🇷/🇬🇧 Bilingual · 1750–2025 · OWID / Global Carbon Budget &amp; climate observatories</sub></p>
+      <a href="https://carbonatlas.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-5B3D35?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/maxin-dac/co2-atlas" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 <a href="https://github.com/maxin-dac/demografia">Demografia</a></h3>
+      <p>Demographic platform tracking the natural balance (births minus deaths) worldwide.</p>
+      <p><sub>🇫🇷/🇬🇧 Bilingual · 236 countries &amp; territories · 1950–2100 · Official UN sources</sub></p>
+      <a href="https://demografia.streamlit.app/" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-9A6700?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/maxin-dac/demografia" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 <a href="https://github.com/maxin-dac/missions-spatiales">OrbitPulse</a></h3>
+      <p>Near real-time orbital launch tracker with schedules, mission objectives, per-flight costs, and Power BI history.</p>
+      <p><sub>🇫🇷/🇬🇧 Bilingual · Live rolling window &amp; 1957–2026 history · Launch Library 2</sub></p>
+      <a href="https://spaceorbit.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-4A5568?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
+      <a href="https://github.com/maxin-dac/missions-spatiales" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</table>
 
 ---
 
@@ -76,35 +97,51 @@ After starting my career in public law, I retrained in IT and then moved into da
 
 **Microsoft Applied Skills**
 
-| Skill | Earned |
-|-------|-------:|
-| Build an agent in Microsoft Copilot Studio | Sep 2026 |
-| Develop an agent with integrated tools | Sep 2026 |
-| Get started developing agents in Microsoft Foundry | Jul 2026 |
-| Implement a Real-Time Intelligence solution with Microsoft Fabric | Dec 2025 |
-| Streamline business workflows with AI chat | Dec 2025 |
-| Generate reports with AI research agents | Nov 2025 |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="650">Skill</th>
+      <th align="right" width="110">Earned</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Build an agent in Microsoft Copilot Studio</td><td align="right">Sep 2026</td></tr>
+    <tr><td>Develop an agent with integrated tools</td><td align="right">Sep 2026</td></tr>
+    <tr><td>Get started developing agents in Microsoft Foundry</td><td align="right">Jul 2026</td></tr>
+    <tr><td>Implement a Real-Time Intelligence solution with Microsoft Fabric</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Streamline business workflows with AI chat</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Generate reports with AI research agents</td><td align="right">Nov 2025</td></tr>
+  </tbody>
+</table>
 
 <details>
 <summary><b>13 more applied skills</b></summary>
 
 <br>
 
-| Skill | Earned |
-|-------|-------:|
-| Protect information in Microsoft 365 Copilot by using Microsoft Purview | Sep 2026 |
-| Manage GitHub secret scanning by using GitHub Copilot | Jul 2026 |
-| Resolve GitHub issues by using GitHub Copilot | Jul 2026 |
-| Accelerate AI-assisted development by using GitHub Copilot | Dec 2025 |
-| Secure Azure services and workloads with Microsoft Defender for Cloud | Dec 2025 |
-| Secure storage for Azure Files and Azure Blob Storage | Dec 2025 |
-| Secure AI solutions in the cloud | Dec 2025 |
-| Get started with cloud security and monitoring tasks | Dec 2025 |
-| Implement retention, eDiscovery, and Communication Compliance in Microsoft Purview | Dec 2025 |
-| Implement information protection and DLP by using Microsoft Purview | Dec 2025 |
-| Deploy and configure Azure Monitor | Dec 2025 |
-| Get started with Azure management tasks | Dec 2025 |
-| Get started with identities and access using Microsoft Entra | Dec 2025 |
+<table>
+  <thead>
+    <tr>
+      <th align="left" width="650">Skill</th>
+      <th align="right" width="110">Earned</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Protect information in Microsoft 365 Copilot by using Microsoft Purview</td><td align="right">Sep 2026</td></tr>
+    <tr><td>Manage GitHub secret scanning by using GitHub Copilot</td><td align="right">Jul 2026</td></tr>
+    <tr><td>Resolve GitHub issues by using GitHub Copilot</td><td align="right">Jul 2026</td></tr>
+    <tr><td>Accelerate AI-assisted development by using GitHub Copilot</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Secure Azure services and workloads with Microsoft Defender for Cloud</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Secure storage for Azure Files and Azure Blob Storage</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Secure AI solutions in the cloud</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Get started with cloud security and monitoring tasks</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Implement retention, eDiscovery, and Communication Compliance in Microsoft Purview</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Implement information protection and DLP by using Microsoft Purview</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Deploy and configure Azure Monitor</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Get started with Azure management tasks</td><td align="right">Dec 2025</td></tr>
+    <tr><td>Get started with identities and access using Microsoft Entra</td><td align="right">Dec 2025</td></tr>
+  </tbody>
+</table>
 
 </details>
 
