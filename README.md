@@ -60,11 +60,11 @@ After starting my career in public law, I retrained in IT and then moved into da
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🚀 <a href="https://github.com/maxin-dac/missions-spatiales">OrbitPulse</a></h3>
+      <h3>🚀 <a href="https://github.com/maxin-dac/orbit-pulse">OrbitPulse</a></h3>
       <p>Near real-time space mission launches tracker with schedules, mission objectives, per-flight costs, and Power BI history.</p>
       <p><sub>🇫🇷/🇬🇧 Bilingual · Live rolling window &amp; 1957–2026 history · Launch Library 2</sub></p>
       <a href="https://spaceorbit.streamlit.app" target="_blank"><img src="https://img.shields.io/badge/▶_Live_Demo-4A5568?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo" /></a>
-      <a href="https://github.com/maxin-dac/missions-spatiales" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
+      <a href="https://github.com/orbit-pulse-spatiales" target="_blank"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code" /></a>
     </td>
     <td width="50%" valign="top"></td>
   </tr>
