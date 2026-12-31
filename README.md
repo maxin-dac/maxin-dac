@@ -19,7 +19,7 @@
 
 ## About
 
-After starting my career in public law, I retrained in IT and then moved into data analytics and BI. Today, as a Data Analyst, I use analysis, visualization, and dashboards to help organizations make informed decisions. My experience includes delivering over ten studies for major clients. With a Master's degree in AI and Business Intelligence, I bring together legal rigour, an IT background, and hands-on data work.
+Coming from public law and retrained in IT, I am a Data and BI Analyst. I analyze data and build dashboards that support clear decisions. I have delivered over ten studies for major clients through freelance engagements. A Master's degree in AI and Business Intelligence, combined with IT support skills, completes my profile.
 
 ---
 
